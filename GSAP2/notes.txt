@@ -1,0 +1,10 @@
+Remember this -
+
+when you wanted to create animation from GSAP in React always select element using 'useRef'
+
+
+Framer Motion - Now its name is Motion
+
+Motion use - motion.div,  motion.p,  motion.h2,  motion.ul
+
+install - npm i motion

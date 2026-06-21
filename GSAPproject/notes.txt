@@ -1,0 +1,5 @@
+
+
+install - 
+ npx create-next-app@latest
+ npm i @gsap/react lenis

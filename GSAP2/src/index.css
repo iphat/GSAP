@@ -1,0 +1,30 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body{
+  background-color: black;
+}
+.page{
+  height: 100vh;
+  width: 100%;
+}
+.box, .box1{
+  height: 200px;
+  width: 200px;
+  background-color: red;
+  margin-bottom:1rem;
+}
+
+.box1{
+  height: 200px;
+  width: 200px;
+  background-color: rgb(51, 0, 255);
+  margin-bottom:1rem;
+}
+
+button{
+  font-size: 6rem;
+}
